@@ -20,6 +20,9 @@
 
 Instead of letting an LLM guess, the bot first searches ShopEase's own policy PDFs (returns, refunds, shipping, warranty and more), retrieves the most relevant passages, and then asks **Gemini** to answer *only* from that context. If the answer isn't in the documents, it says so, so **no hallucinated policies, fees or deadlines**.
 
+
+<img src="docs/demo.png" alt="ShopEase AI Customer Support chat UI" width="700">
+
 ---
 
 ## 🎯 Features
